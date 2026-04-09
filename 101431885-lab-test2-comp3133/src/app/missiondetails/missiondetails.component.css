@@ -1,0 +1,43 @@
+.details-card {
+  position: sticky;
+  top: 24px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.patch {
+  display: block;
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  margin: 0 auto 12px;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.5;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.links a {
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #111827;
+  color: white;
+}
+
+.empty {
+  text-align: center;
+}

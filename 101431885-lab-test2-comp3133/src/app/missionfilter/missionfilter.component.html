@@ -1,0 +1,12 @@
+<section class="filter-panel">
+  <h2>Filter by Launch Year</h2>
+  <div class="buttons">
+    <button
+      type="button"
+      *ngFor="let year of years"
+      (click)="filter(year)"
+      [class.active]="(year === 'All' && !selectedYear) || year === selectedYear">
+      {{ year }}
+    </button>
+  </div>
+</section>

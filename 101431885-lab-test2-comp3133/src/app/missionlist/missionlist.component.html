@@ -1,0 +1,21 @@
+<section>
+  <div *ngIf="loading" class="message">Loading missions...</div>
+  <div *ngIf="error" class="message error">{{ error }}</div>
+
+  <div class="grid" *ngIf="!loading && !error">
+    <article class="card" *ngFor="let mission of missions" (click)="selectMission(mission)">
+      <img
+        [src]="mission.links.mission_patch_small || 'https://via.placeholder.com/120x120?text=No+Image'"
+        [alt]="mission.mission_name"
+      />
+
+      <div class="content">
+        <h3>{{ mission.mission_name }}</h3>
+        <p><strong>Flight Number:</strong> {{ mission.flight_number }}</p>
+        <p><strong>Launch Year:</strong> {{ mission.launch_year }}</p>
+        <p><strong>Rocket:</strong> {{ mission.rocket.rocket_name }} ({{ mission.rocket.rocket_type }})</p>
+        <p class="details">{{ mission.details || 'No details available.' }}</p>
+      </div>
+    </article>
+  </div>
+</section>
